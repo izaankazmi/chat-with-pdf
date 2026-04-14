@@ -40,7 +40,7 @@ Get a free API key at https://console.groq.com
 streamlit run app.py
 
 ## Project Structure
-
+```
 chat-with-pdf/
 ├── app.py              # Main Streamlit app and UI
 ├── chatbot.py          # Groq LLM integration
@@ -49,7 +49,7 @@ chat-with-pdf/
 ├── list_models.py      # Utility to list available Groq models
 ├── requirements.txt    # Python dependencies
 └── .env                # API keys (not included in repo)
-
+```
 ## Requirements
 
 - Python 3.9+
